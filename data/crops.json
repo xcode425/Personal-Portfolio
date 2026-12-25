@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "coordinateSpace": "normalized-frame-center-offset",
+  "crops": [
+    { "slotId": "CH01-P01-IMG01", "scale": 1, "offsetX": 0, "offsetY": 0 }
+  ]
+}

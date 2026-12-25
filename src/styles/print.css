@@ -1,0 +1,14 @@
+@page { size: A4 portrait; margin: 0; }
+
+@media print {
+  html, body, #root { width: 210mm; margin: 0 !important; padding: 0 !important; background: #fff !important; }
+  body { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .control-panel, .workspace-heading, .screen-only, .bleed-guide, .guide-safe, .guide-margins, .guide-grid,
+  .placeholder-content strong, .placeholder-content .slot-mm-size, .placeholder-content .local-image-button,
+  .text-placeholder strong { display: none !important; }
+  .chapter-group[hidden] { display: none !important; }
+  .chapter-group { display: block !important; }
+  .page-shell { width: 210mm !important; height: 297mm !important; margin: 0 !important; }
+  .a4-page { width: 210mm !important; height: 297mm !important; transform: scale(1) !important; overflow: hidden !important; }
+  .crop-frame, .text-placeholder { border-color: transparent !important; background: transparent !important; }
+}

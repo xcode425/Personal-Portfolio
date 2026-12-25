@@ -1,0 +1,34 @@
+.page-shell {
+  position: relative;
+  width: calc(210mm * var(--page-zoom));
+  height: calc(297mm * var(--page-zoom));
+  flex: 0 0 auto;
+  margin: 10mm;
+}
+
+.a4-page {
+  position: relative;
+  width: 210mm;
+  height: 297mm;
+  box-sizing: border-box;
+  padding: var(--margin-top) var(--margin-right) var(--margin-bottom) var(--margin-left);
+  overflow: hidden;
+  background: #fff;
+  color: #181818;
+  transform: scale(var(--page-zoom));
+  transform-origin: top left;
+  box-shadow: 0 1mm 5mm rgb(20 20 20 / 14%);
+}
+
+.page-content { position: relative; width: 100%; height: 100%; z-index: 1; }
+.bleed-guide { position: absolute; inset: -3mm; border: .35mm dashed #e14c4c; pointer-events: none; z-index: 4; }
+.guide-safe { position: absolute; inset: var(--safe-inset); border: .25mm dashed #5681c2; pointer-events: none; z-index: 3; }
+.guide-margins { position: absolute; top: var(--margin-top); bottom: var(--margin-bottom); left: var(--margin-left); right: var(--margin-right); border: .25mm solid rgb(83 116 93 / 55%); pointer-events: none; z-index: 3; }
+.guide-grid { position: absolute; top: var(--margin-top); bottom: var(--margin-bottom); left: var(--margin-left); right: var(--margin-right); pointer-events: none; z-index: 2; background-image: repeating-linear-gradient(to right, transparent 0, transparent calc((100% - (var(--grid-columns) - 1) * var(--grid-gutter)) / var(--grid-columns)), rgb(34 104 167 / 10%) calc((100% - (var(--grid-columns) - 1) * var(--grid-gutter)) / var(--grid-columns)), rgb(34 104 167 / 10%) calc((100% - (var(--grid-columns) - 1) * var(--grid-gutter)) / var(--grid-columns) + var(--grid-gutter))); }
+.schema-grid { position: relative; width: 100%; height: 100%; display: grid; }
+
+@media print {
+  .page-shell { width: 210mm !important; height: 297mm !important; margin: 0 !important; overflow: visible !important; }
+  .a4-page { transform: scale(1) !important; box-shadow: none !important; break-after: page; page-break-after: always; }
+  .a4-page:last-child { break-after: auto; page-break-after: auto; }
+}

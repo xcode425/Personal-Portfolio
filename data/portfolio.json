@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "document": {
+    "trimSizeMm": { "width": 210, "height": 297 },
+    "bleedMm": 3,
+    "safeInsetMm": 6,
+    "binding": "perfect-bound",
+    "marginsMm": {
+      "top": 22,
+      "bottom": 22,
+      "outside": 19,
+      "inside": 26
+    },
+    "grid": { "columns": 6, "gutterMm": 4.5, "rowCount": 12 }
+  },
+  "chapters": [
+    { "id": "CH01", "title": "导览", "projects": ["目录", "个人介绍"] },
+    {
+      "id": "CH02",
+      "title": "策划运营类",
+      "projects": [
+        "2025 高崎海洋文化时尚艺术季",
+        "2026 厦门城市设计周海沧湖公共空间艺术装置展",
+        "2026 大中学生两岸 24H 实体建造活动"
+      ]
+    },
+    { "id": "CH03", "title": "产品类", "projects": ["个人网页", "工作室网页搭建", "Agent 简历助手"] },
+    { "id": "CH04", "title": "建筑设计类", "projects": ["松熹中学", "厦门一等邮局室内", "宁化博物馆", "火炬园改造"] },
+    { "id": "CH05", "title": "个人摄影与模型作品", "projects": ["个人摄影", "模型作品"] }
+  ],
+  "pages": [
+    {
+      "id": "CH01-P01",
+      "chapterId": "CH01",
+      "pageNumber": 1,
+      "side": "odd",
+      "grid": { "columns": 6, "gutterMm": 4.5, "rowCount": 12 },
+      "config": { "chrome": { "cover": false, "header": false, "footer": false, "pageNumber": false, "footnote": false, "decorativeRules": false } },
+      "textSlots": [
+        { "slotId": "CH01-P01-TXT01", "label": "目录与个人介绍预留", "grid": { "column": 1, "columnSpan": 3, "row": 1, "rowSpan": 4 } }
+      ],
+      "imageSlots": [
+        { "slotId": "CH01-P01-IMG01", "assetPath": null, "label": "图片占位", "grid": { "column": 4, "columnSpan": 3, "row": 1, "rowSpan": 5 } }
+      ]
+    },
+    {
+      "id": "CH02-P01",
+      "chapterId": "CH02",
+      "pageNumber": 3,
+      "side": "odd",
+      "grid": { "columns": 6, "gutterMm": 4.5, "rowCount": 12 },
+      "config": { "chrome": { "cover": false, "header": false, "footer": false, "pageNumber": false, "footnote": false, "decorativeRules": false } },
+      "textSlots": [{ "slotId": "CH02-P01-TXT01", "label": "策划运营项目内容预留", "grid": { "column": 1, "columnSpan": 2, "row": 1, "rowSpan": 5 } }],
+      "imageSlots": [{ "slotId": "CH02-P01-IMG01", "assetPath": null, "label": "图片占位", "grid": { "column": 3, "columnSpan": 4, "row": 1, "rowSpan": 6 } }]
+    },
+    {
+      "id": "CH03-P01",
+      "chapterId": "CH03",
+      "pageNumber": 5,
+      "side": "odd",
+      "grid": { "columns": 6, "gutterMm": 4.5, "rowCount": 12 },
+      "config": { "chrome": { "cover": false, "header": false, "footer": false, "pageNumber": false, "footnote": false, "decorativeRules": false } },
+      "textSlots": [{ "slotId": "CH03-P01-TXT01", "label": "产品项目内容预留", "grid": { "column": 1, "columnSpan": 2, "row": 1, "rowSpan": 5 } }],
+      "imageSlots": [{ "slotId": "CH03-P01-IMG01", "assetPath": null, "label": "图片占位", "grid": { "column": 3, "columnSpan": 4, "row": 1, "rowSpan": 6 } }]
+    },
+    {
+      "id": "CH04-P01",
+      "chapterId": "CH04",
+      "pageNumber": 7,
+      "side": "odd",
+      "grid": { "columns": 6, "gutterMm": 4.5, "rowCount": 12 },
+      "config": { "chrome": { "cover": false, "header": false, "footer": false, "pageNumber": false, "footnote": false, "decorativeRules": false } },
+      "textSlots": [{ "slotId": "CH04-P01-TXT01", "label": "建筑设计项目内容预留", "grid": { "column": 1, "columnSpan": 2, "row": 1, "rowSpan": 5 } }],
+      "imageSlots": [{ "slotId": "CH04-P01-IMG01", "assetPath": null, "label": "图片占位", "grid": { "column": 3, "columnSpan": 4, "row": 1, "rowSpan": 6 } }]
+    },
+    {
+      "id": "CH05-P01",
+      "chapterId": "CH05",
+      "pageNumber": 9,
+      "side": "odd",
+      "grid": { "columns": 6, "gutterMm": 4.5, "rowCount": 12 },
+      "config": { "chrome": { "cover": false, "header": false, "footer": false, "pageNumber": false, "footnote": false, "decorativeRules": false } },
+      "textSlots": [],
+      "imageSlots": [{ "slotId": "CH05-P01-IMG01", "assetPath": null, "label": "图片占位", "grid": { "column": 1, "columnSpan": 4, "row": 1, "rowSpan": 7 } }]
+    }
+  ]
+}

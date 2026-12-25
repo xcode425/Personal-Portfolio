@@ -1,0 +1,7 @@
+node_modules/
+02-产出/
+dist/
+.DS_Store
+Thumbs.db
+*.log
+.vite/
